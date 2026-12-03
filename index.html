@@ -1,0 +1,175 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoiceOps Saathi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>⚙ VoiceOps Saathi</h2>
+
+            <p class="tagline">Your Factory Assistant</p>
+
+            <div class="menu">
+                <button onclick="showPage('chat')">💬 AI Assistant</button>
+                <button onclick="showPage('machine')">🏭 Machines</button>
+                <button onclick="showPage('stock')">📦 Spare Parts</button>
+                <button onclick="showPage('ticket')">🎫 Maintenance</button>
+            </div>
+
+            <div class="sidebar-bottom">
+                <p>Telugu + English</p>
+                <p>AI Powered Assistant</p>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+
+            <header>
+                <div>
+                    <h1>Welcome to VoiceOps Saathi</h1>
+                    <p>Your Smart Factory Support Assistant</p>
+                </div>
+
+                <span class="status">● Online</span>
+            </header>
+
+            <!-- Chat Section -->
+            <section id="chat" class="page active">
+
+                <div class="chat-heading">
+                    <h2>AI Assistant</h2>
+                    <p>Ask your factory questions in Telugu or English.</p>
+                </div>
+
+                <div id="chat-box" class="chat-box">
+
+                    <div class="bot-message">
+                        Hello! I am VoiceOps Saathi.
+
+                        <br><br>
+
+                        Namaskaram! Mee factory problems
+                        gurinchi nannu adagochu.
+                    </div>
+
+                </div>
+
+                <div class="input-area">
+
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Type your question here..."
+                    >
+
+                    <button id="send-button" onclick="sendMessage()">
+                        Send
+                    </button>
+
+                    <button id="voice-button" onclick="startVoice()">
+                        🎤
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Machine Section -->
+            <section id="machine" class="page">
+
+                <h2>Machine Details</h2>
+
+                <div class="info-card">
+                    <h3>Machine M101</h3>
+                    <p>Motor Machine</p>
+                    <p>Status: Registered</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Machine M102</h3>
+                    <p>Cooling Machine</p>
+                    <p>Status: Registered</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Machine M103</h3>
+                    <p>Packing Machine</p>
+                    <p>Status: Registered</p>
+                </div>
+
+            </section>
+
+            <!-- Spare Parts Section -->
+            <section id="stock" class="page">
+
+                <h2>Spare Parts</h2>
+
+                <div class="info-card">
+                    <h3>Motor Relay</h3>
+                    <p>Available Quantity: 12</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Cooling Fan</h3>
+                    <p>Available Quantity: 0</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Bearing</h3>
+                    <p>Available Quantity: 8</p>
+                </div>
+
+            </section>
+
+            <!-- Maintenance Section -->
+            <section id="ticket" class="page">
+
+                <h2>Maintenance Support</h2>
+
+                <div class="info-card">
+                    <h3>Create Maintenance Ticket</h3>
+
+                    <input
+                        type="text"
+                        id="machine-id"
+                        placeholder="Enter Machine ID"
+                    >
+
+                    <textarea
+                        id="problem"
+                        placeholder="Describe the problem"
+                    ></textarea>
+
+                    <button onclick="createTicket()">
+                        Create Ticket
+                    </button>
+
+                    <p id="ticket-result"></p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
